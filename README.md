@@ -1,0 +1,2 @@
+# Student-Performance-Prediction-Using-Random-Forest-Classification
+Student Performance Prediction Using Random Forest Classification is a machine learning project built with Python and Scikit-learn. It predicts student placement status using academic performance features. The project includes EDA, data preprocessing, feature scaling, model training, evaluation, and prediction with accurate and reliable
